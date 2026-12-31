@@ -1,5 +1,8 @@
 # lontengC
 
+![Java](https://img.shields.io/badge/Java-21-orange)
+![Minecraft](https://img.shields.io/badge/Minecraft-1.21.8-green)
+
 一个普通到不能再普通的自制插件。
 
 ## 环境要求
